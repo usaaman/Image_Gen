@@ -5,7 +5,7 @@ import { AppContext } from '../context/AppContextObject'
 
 const Navbar = () => {
 
-    const { user, setUser, setShowLogin } = useContext(AppContext)
+    const { user, setUser, setShowLogin, credit } = useContext(AppContext)
     const navigate = useNavigate()
 
     return (
@@ -19,8 +19,8 @@ const Navbar = () => {
                     user ?
                         <div className='flex items-center gap-2 sm:gap-3'>
                             <button type='button' aria-label='View credit plans' onClick={() => navigate('/buy')} className='flex items-center gap-2 bg-blue-100 px-4 sm:px-6 py-1.5 sm:py-3 rounded-full cursor-pointer hover:scale-105 hover:bg-blue-200/70 transition-all duration-500'>
-                                <img className='w-5' src={assets.credit_star} alt="" />
-                                <p className='text-xs sm:text-sm font-medium text-gray-600'>Credits left : 50</p>
+                                <img className='w-5' src={assets.credit_star} alt="Credit star" />
+                                <p className='text-xs sm:text-sm font-medium text-gray-600'>Credits left : {credit}</p>
                             </button>
                             <p className='text-gray-600 max-sm:hidden pl-4'>Hi, GreatStack</p>
                             <div className='relative group'>
