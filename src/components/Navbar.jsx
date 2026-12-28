@@ -38,8 +38,8 @@ const Navbar = () => {
                         </div>
                         :
                         <div className='flex items-center gap-2 sm:gap-5'>
-                            <p onClick={() => navigate('/buy')} className='cursor-pointer'>Pricing</p>
-                            <button type='button' aria-label='Open login modal' onClick={() => setShowLogin(true)} className='bg-zinc-800 text-white px-7 py-2 sm:px-10 text-sm rounded-full'>Login</button>
+                            <button type='button' onClick={() => navigate('/buy')} className='cursor-pointer hover:text-blue-600 transition-colors'>Pricing</button>
+                            <button type='button' aria-label='Open login modal' onClick={() => setShowLogin(true)} className='bg-zinc-800 text-white px-7 py-2 sm:px-10 text-sm rounded-full hover:bg-zinc-700 transition-colors'>Login</button>
                         </div>
                 }
             </div>
