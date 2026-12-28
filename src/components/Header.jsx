@@ -31,7 +31,7 @@ const Header = () => {
                 transition={{ delay: 0.2, duration: 0.8 }}
             >
                 <p>Best text to image generator</p>
-                <img src={assets.star_icon} alt="" />
+                <img src={assets.star_icon} alt="Sparkle icon" decoding="async" />
             </motion.div>
 
             <motion.h1 className='text-4xl max-w-[300px] sm:text-7xl sm:max-w-[590px] mx-auto mt-10 text-center'
@@ -54,7 +54,7 @@ const Header = () => {
                 transition={{ default: { duration: 0.5 }, opacity: { delay: 0.8, duration: 1 } }}
             >
                 Generate Images
-                <img className='h-6' src={assets.star_group} alt="" />
+                <img className='h-6' src={assets.star_group} alt="Sparkle stars" decoding="async" />
             </motion.button>
 
             <motion.div
@@ -67,7 +67,7 @@ const Header = () => {
                         whileHover={{ scale: 1.05, duration: 0.1 }}
                         className='rounded hover:scale-105 transition-all duration-300 cursor-pointer max-sm:w-10'
                         src={index % 2 === 0 ? assets.sample_img_2 : assets.sample_img_1}
-                        alt="" key={index} width={70} />
+                        alt={`Sample AI artwork ${index + 1}`} decoding="async" key={index} width={70} />
                 ))}
             </motion.div>
 
