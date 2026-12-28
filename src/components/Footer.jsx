@@ -3,7 +3,7 @@ import { assets } from '../assets/assets'
 
 const Footer = () => {
     return (
-        <div className='flex items-center justify-between gap-4 py-3 mt-20'>
+        <footer className='flex flex-wrap items-center justify-between gap-4 py-3 mt-20'>
 
             <img src={assets.logo} alt="Imagify logo" width={150} />
 
@@ -21,7 +21,7 @@ const Footer = () => {
                 </a>
             </div>
 
-        </div>
+        </footer>
     )
 }
 
