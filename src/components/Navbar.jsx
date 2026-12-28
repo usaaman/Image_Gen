@@ -24,11 +24,11 @@ const Navbar = () => {
                             </button>
                             <p className='text-gray-600 max-sm:hidden pl-4'>Hi, GreatStack</p>
                             <div className='relative group'>
-                                <button type='button' aria-label='Account menu' className='rounded-full flex items-center'>
+                                <button type='button' aria-label='Account menu' aria-haspopup='menu' className='rounded-full flex items-center cursor-pointer'>
                                     <img src={assets.profile_icon} className='w-10 drop-shadow' alt="User profile" />
                                 </button>
                                 <div className='absolute hidden group-hover:block group-focus-within:block top-0 right-0 z-10 text-black rounded pt-12'>
-                                    <ul className='list-none m-0 p-2 bg-white rounded-md border text-sm shadow-sm'>
+                                    <ul role='menu' className='list-none m-0 p-2 bg-white rounded-md border text-sm shadow-sm'>
                                         <li>
                                             <button type='button' onClick={() => setUser(null)} className='w-full text-left py-1 px-2 cursor-pointer pr-10 rounded hover:bg-gray-100'>Logout</button>
                                         </li>
