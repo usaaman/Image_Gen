@@ -25,7 +25,7 @@ const Login = () => {
     }, [setShowLogin])
 
     return (
-        <div onClick={(e) => { if (e.target === e.currentTarget) setShowLogin(false) }} className='fixed top-0 left-0 right-0 bottom-0 z-10 p-4 backdrop-blur-sm bg-black/30 flex justify-center items-center'>
+        <div role='dialog' aria-modal='true' aria-labelledby='login-modal-title' onClick={(e) => { if (e.target === e.currentTarget) setShowLogin(false) }} className='fixed top-0 left-0 right-0 bottom-0 z-10 p-4 backdrop-blur-sm bg-black/30 flex justify-center items-center'>
 
             <motion.form
                 initial={{ opacity: 0.2, y: 50 }}
@@ -33,22 +33,22 @@ const Login = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 className='relative bg-white p-8 sm:p-10 w-full max-w-sm rounded-xl text-slate-500 shadow-xl'>
-                <h1 className='text-center text-2xl text-neutral-700 font-medium'>{state}</h1>
+                <h1 id='login-modal-title' className='text-center text-2xl text-neutral-700 font-medium'>{state}</h1>
                 <p className='text-sm'>Welcome back! Please sign in to continue</p>
 
                 {state !== 'Login' && <div className='border px-6 py-2 flex items-center gap-2 rounded-full mt-5'>
                     <img src={assets.user_icon} alt="" />
-                    <input type="text" className='outline-none text-sm' placeholder='Full Name' required />
+                    <input type="text" autoComplete="name" className='outline-none text-sm flex-1' placeholder='Full Name' required />
                 </div>}
 
                 <div className='border px-6 py-2 flex items-center gap-2 rounded-full mt-4'>
                     <img src={assets.email_icon} alt="" />
-                    <input type="email" className='outline-none text-sm' placeholder='Email id' required />
+                    <input type="email" autoComplete="email" className='outline-none text-sm flex-1' placeholder='Email id' required />
                 </div>
 
                 <div className='border px-6 py-2 flex items-center gap-2 rounded-full mt-4'>
                     <img src={assets.lock_icon} alt="" />
-                    <input type="password" className='outline-none text-sm' placeholder='Password' required />
+                    <input type="password" autoComplete={state === 'Login' ? 'current-password' : 'new-password'} className='outline-none text-sm flex-1' placeholder='Password' required />
                 </div>
 
                 <p className='text-sm text-blue-600 my-4 cursor-pointer'>Forgot password?</p>
