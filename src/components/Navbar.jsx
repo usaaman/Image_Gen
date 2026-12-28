@@ -9,7 +9,7 @@ const Navbar = () => {
     const navigate = useNavigate()
 
     return (
-        <div className='flex items-center justify-between py-4'>
+        <nav aria-label='Primary navigation' className='flex items-center justify-between py-4'>
             <Link to='/'>
                 <img src={assets.logo} alt="Imagify logo" className='w-28 sm:w-32 lg:w-40' />
             </Link>
@@ -43,7 +43,7 @@ const Navbar = () => {
                         </div>
                 }
             </div>
-        </div>
+        </nav>
     )
 }
 
