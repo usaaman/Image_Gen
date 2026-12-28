@@ -11,10 +11,18 @@ const Login = () => {
     useEffect(() => {
         document.body.style.overflow = 'hidden';
 
+        const handleKeyDown = (e) => {
+            if (e.key === 'Escape') {
+                setShowLogin(false);
+            }
+        };
+        window.addEventListener('keydown', handleKeyDown);
+
         return () => {
             document.body.style.overflow = 'unset';
+            window.removeEventListener('keydown', handleKeyDown);
         }
-    }, [])
+    }, [setShowLogin])
 
     return (
         <div className='fixed top-0 left-0 right-0 bottom-0 z-10 backdrop-blur-sm bg-black/30 flex justify-center items-center'>
