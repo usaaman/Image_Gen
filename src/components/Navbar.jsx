@@ -5,7 +5,7 @@ import { AppContext } from '../context/AppContextObject'
 
 const Navbar = () => {
 
-    const { user, setShowLogin } = useContext(AppContext)
+    const { user, setUser, setShowLogin } = useContext(AppContext)
     const navigate = useNavigate()
 
     return (
@@ -30,7 +30,7 @@ const Navbar = () => {
                                 <div className='absolute hidden group-hover:block group-focus-within:block top-0 right-0 z-10 text-black rounded pt-12'>
                                     <ul className='list-none m-0 p-2 bg-white rounded-md border text-sm shadow-sm'>
                                         <li>
-                                            <button type='button' className='w-full text-left py-1 px-2 cursor-pointer pr-10 rounded hover:bg-gray-100'>Logout</button>
+                                            <button type='button' onClick={() => setUser(null)} className='w-full text-left py-1 px-2 cursor-pointer pr-10 rounded hover:bg-gray-100'>Logout</button>
                                         </li>
                                     </ul>
                                 </div>
