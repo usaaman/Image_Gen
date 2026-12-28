@@ -1,6 +1,5 @@
-import { createContext, useState } from "react";
-
-export const AppContext = createContext()
+import { useState } from "react";
+import { AppContext } from "./AppContextObject";
 
 const AppContextProvider = (props) => {
     const [user, setUser] = useState(null);
