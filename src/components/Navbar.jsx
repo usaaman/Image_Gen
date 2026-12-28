@@ -18,7 +18,7 @@ const Navbar = () => {
                 {
                     user ?
                         <div className='flex items-center gap-2 sm:gap-3'>
-                            <button type='button' aria-label='View credit plans' onClick={() => navigate('/buy')} className='flex items-center gap-2 bg-blue-100 px-4 sm:px-6 py-1.5 sm:py-3 rounded-full hover:scale-105 transition-all duration-700'>
+                            <button type='button' aria-label='View credit plans' onClick={() => navigate('/buy')} className='flex items-center gap-2 bg-blue-100 px-4 sm:px-6 py-1.5 sm:py-3 rounded-full cursor-pointer hover:scale-105 hover:bg-blue-200/70 transition-all duration-500'>
                                 <img className='w-5' src={assets.credit_star} alt="" />
                                 <p className='text-xs sm:text-sm font-medium text-gray-600'>Credits left : 50</p>
                             </button>
@@ -39,7 +39,7 @@ const Navbar = () => {
                         :
                         <div className='flex items-center gap-2 sm:gap-5'>
                             <button type='button' onClick={() => navigate('/buy')} className='cursor-pointer hover:text-blue-600 transition-colors'>Pricing</button>
-                            <button type='button' aria-label='Open login modal' onClick={() => setShowLogin(true)} className='bg-zinc-800 text-white px-7 py-2 sm:px-10 text-sm rounded-full hover:bg-zinc-700 transition-colors'>Login</button>
+                            <button type='button' aria-label='Open login modal' onClick={() => setShowLogin(true)} className='bg-zinc-800 text-white px-7 py-2 sm:px-10 text-sm rounded-full cursor-pointer hover:bg-zinc-700 active:scale-95 transition-all'>Login</button>
                         </div>
                 }
             </div>
