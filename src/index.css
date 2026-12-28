@@ -15,6 +15,13 @@ html{
 body{
   margin: 0;
   color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection{
+  background-color: #dbeafe;
+  color: #1e3a8a;
 }
 
 .placeholder-color{
