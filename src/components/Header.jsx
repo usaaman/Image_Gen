@@ -34,7 +34,7 @@ const Header = () => {
                 <img src={assets.star_icon} alt="Sparkle icon" decoding="async" />
             </motion.div>
 
-            <motion.h1 className='text-4xl max-w-[300px] sm:text-7xl sm:max-w-[590px] mx-auto mt-10 text-center'
+            <motion.h1 className='text-4xl leading-tight max-w-[300px] sm:text-7xl sm:leading-[1.1] sm:max-w-[590px] mx-auto mt-10 text-center'
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.4, duration: 2 }}
@@ -65,7 +65,7 @@ const Header = () => {
                 {Array(6).fill('').map((item, index) => (
                     <motion.img
                         whileHover={{ scale: 1.05, duration: 0.1 }}
-                        className='rounded hover:scale-105 transition-all duration-300 cursor-pointer max-sm:w-10'
+                        className='rounded object-cover aspect-square hover:scale-105 transition-all duration-300 cursor-pointer max-sm:w-10'
                         src={index % 2 === 0 ? assets.sample_img_2 : assets.sample_img_1}
                         alt={`Sample AI artwork ${index + 1}`} decoding="async" key={index} width={70} />
                 ))}
