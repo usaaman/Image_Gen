@@ -8,9 +8,15 @@ const Result = () => {
     const [isImageLoaded, setIsImageLoaded] = useState(false)
     const [loading] = useState(false)
     const [input, setInput] = useState('')
+    const [error, setError] = useState('')
 
     const onSubmitHandler = async (e) => {
         e.preventDefault()
+        if (!input.trim()) {
+            setError('Please describe the image you want to generate.')
+            return
+        }
+        setError('')
     }
 
     return (
@@ -37,6 +43,9 @@ const Result = () => {
                         className='bg-zinc-900 px-10 sm:px-16 py-3 rounded-full'>Generate</button>
                 </div>
             }
+            {!isImageLoaded && error && (
+                <p role='alert' className='text-sm text-red-600 mt-3'>{error}</p>
+            )}
 
             {isImageLoaded &&
                 <div className='flex gap-2 flex-wrap justify-center text-white text-sm p-0.5 mt-10 rounded-full'>
