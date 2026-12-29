@@ -16,20 +16,20 @@ const Testimonials = () => {
 
             <div className='flex flex-wrap justify-center gap-6 w-full'>
                 {testimonialsData.map((testimonial, index) => (
-                    <div key={index}
+                    <article key={index}
                         className='bg-white/20 p-8 sm:p-12 rounded-lg shadow-md border w-full max-w-80 flex flex-col cursor-pointer hover:scale-[1.02] transition-all'>
-                        <div className='flex flex-col items-center'>
+                        <div className='flex flex-col items-center flex-1'>
                             <img src={testimonial.image} alt={testimonial.name} className='rounded-full w-14' />
-                            <h2 className='text-xl font-semibold mt-3'>{testimonial.name}</h2>
+                            <h3 className='text-xl font-semibold mt-3'>{testimonial.name}</h3>
                             <p className='text-gray-500 mb-4'>{testimonial.role}</p>
                             <div className='flex mb-4' role='img' aria-label={`${testimonial.stars} out of 5 stars`}>
-                                {Array(testimonial.stars).fill().map((item, index) => (
-                                    <img key={index} src={assets.rating_star} alt="" />
+                                {Array(testimonial.stars).fill().map((item, starIdx) => (
+                                    <img key={starIdx} src={assets.rating_star} alt="" />
                                 ))}
                             </div>
-                            <p className='text-center text-sm text-gray-600'>{testimonial.text}</p>
+                            <blockquote className='text-center text-sm text-gray-600 m-0'>{testimonial.text}</blockquote>
                         </div>
-                    </div>
+                    </article>
                 ))}
             </div>
 
