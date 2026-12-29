@@ -20,13 +20,13 @@ const BuyCredit = () => {
             <div className='flex flex-wrap justify-center gap-6 text-left'>
                 {plans.map((item, index) => (
                     <div key={index}
-                        className='bg-white drop-shadow-sm border rounded-lg py-10 sm:py-12 px-6 sm:px-8 w-full max-w-72 text-gray-600 hover:scale-105 transition-all duration-500'>
+                        className='bg-white drop-shadow-sm border border-gray-200 hover:border-blue-200 hover:shadow-md rounded-lg py-10 sm:py-12 px-6 sm:px-8 w-full max-w-72 text-gray-600 hover:scale-105 transition-all duration-500'>
                         <img width={40} src={assets.logo_icon} alt={`${item.id} plan icon`} />
                         <p className='mt-3 mb-1 font-semibold'>{item.id}</p>
                         <p className='text-sm'>{item.desc}</p>
                         <p className='mt-6'>
                             <span className='text-3xl font-medium'>${item.price} </span>/ {item.credits} credits</p>
-                        <button type='button' className='w-full bg-gray-800 text-white mt-8 text-sm rounded-md py-2.5 min-w-44'>{user ? 'Purchase' : 'Get Started'}</button>
+                        <button type='button' className='w-full bg-gray-800 text-white mt-8 text-sm rounded-md py-2.5 min-w-44 cursor-pointer hover:bg-gray-900 active:scale-[0.98] transition-all'>{user ? 'Purchase' : 'Get Started'}</button>
                     </div>
                 ))}
             </div>
