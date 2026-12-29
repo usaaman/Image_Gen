@@ -34,7 +34,7 @@ const Login = () => {
                 viewport={{ once: true }}
                 className='relative bg-white p-8 sm:p-10 w-full max-w-sm rounded-xl text-slate-500 shadow-xl'>
                 <h1 id='login-modal-title' className='text-center text-2xl text-neutral-700 font-medium'>{state}</h1>
-                <p className='text-sm'>Welcome back! Please sign in to continue</p>
+                <p className='text-sm text-center mt-1'>{state === 'Login' ? 'Welcome back! Please sign in to continue' : 'Create your account to start generating images'}</p>
 
                 {state !== 'Login' && <div className='border px-6 py-2 flex items-center gap-2 rounded-full mt-5'>
                     <img src={assets.user_icon} alt="" />
