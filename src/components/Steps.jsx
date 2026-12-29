@@ -17,7 +17,7 @@ const Steps = () => {
             <ol className='space-y-4 w-full max-w-3xl text-sm list-none p-0 m-0'>
                 {stepsData.map((item, index) => (
                     <li key={index}
-                        className='flex items-start sm:items-center gap-4 p-4 sm:p-5 px-5 sm:px-8 bg-white/20 shadow-md border cursor-pointer hover:scale-[1.02] transition-all duration-300 rounded-lg'>
+                        className='flex items-start sm:items-center gap-4 p-4 sm:p-5 px-5 sm:px-8 bg-white/20 shadow-md border border-gray-200 hover:border-blue-200 hover:shadow-lg cursor-pointer hover:scale-[1.02] transition-all duration-300 rounded-lg'>
                         <img width={40} src={item.icon} alt={`${item.title} icon`} />
                         <div>
                             <h3 className='text-xl font-medium'>{item.title}</h3>
