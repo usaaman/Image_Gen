@@ -27,7 +27,7 @@ const Login = () => {
     return (
         <div role='dialog' aria-modal='true' aria-labelledby='login-modal-title' onClick={(e) => { if (e.target === e.currentTarget) setShowLogin(false) }} className='fixed top-0 left-0 right-0 bottom-0 z-10 p-4 backdrop-blur-sm bg-black/30 flex justify-center items-center'>
 
-            <motion.form
+            <motion.form onSubmit={(e) => { e.preventDefault(); setShowLogin(false); }}
                 initial={{ opacity: 0.2, y: 50 }}
                 transition={{ duration: 0.3 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -53,13 +53,15 @@ const Login = () => {
 
                 <p className='text-sm text-blue-600 my-4 cursor-pointer'>Forgot password?</p>
 
-                <button className='bg-blue-600 w-full text-white py-2 rounded-full'>{state === 'Login' ? 'login' : 'create account'}</button>
+                <button type='submit' className='bg-blue-600 w-full text-white py-2 rounded-full cursor-pointer hover:bg-blue-700 transition-colors'>{state === 'Login' ? 'login' : 'create account'}</button>
 
                 {state === 'Login' ? <p className='mt-5 text-center'>Don't have an account? <span className='text-blue-600 cursor-pointer' onClick={() => setState('Sign Up')}>Sign up</span></p>
                     :
                     <p className='mt-5 text-center'>Already have an account? <span className='text-blue-600 cursor-pointer' onClick={() => setState('Login')}>Login</span></p>}
 
-                <img onClick={() => setShowLogin(false)} src={assets.cross_icon} alt="" className='absolute top-5 right-5 cursor-pointer' />
+                <button type='button' aria-label='Close login modal' onClick={() => setShowLogin(false)} className='absolute top-5 right-5 cursor-pointer p-1 rounded-full hover:bg-gray-100'>
+                    <img src={assets.cross_icon} alt="" aria-hidden="true" />
+                </button>
             </motion.form>
 
         </div>
