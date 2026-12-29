@@ -1,15 +1,17 @@
 import React from 'react'
 import { assets } from '../assets/assets'
 
+const CURRENT_YEAR = new Date().getFullYear()
+
 const Footer = () => {
     return (
         <footer className='flex flex-wrap items-center justify-between gap-4 py-3 mt-20'>
 
             <img src={assets.logo} alt="Imagify logo" width={150} />
 
-            <p className='flex-1 border-l border-gray-400 pl-4 text-sm text-gray-500 max-sm:hidden'>Copyright @GreatStack.dev | All right reserved.</p>
+            <p className='flex-1 border-l border-gray-400 pl-4 text-sm text-gray-500 max-sm:hidden'>Copyright © {CURRENT_YEAR} GreatStack.dev | All rights reserved.</p>
 
-            <div className='flex gap-2.5'>
+            <div className='flex gap-2.5' aria-label='Social media links'>
                 <a href='#facebook' aria-label='Imagify on Facebook' className='hover:opacity-80 transition-opacity'>
                     <img src={assets.facebook_icon} alt="Facebook" width={35} />
                 </a>
