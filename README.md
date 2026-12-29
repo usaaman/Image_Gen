@@ -16,6 +16,15 @@ npm install
 npm run dev
 ```
 
+## Routes
+
+| Route | Component | Description |
+| --- | --- | --- |
+| `/` | `Home` | Landing page with hero, steps, description, testimonials, and CTA |
+| `/result` | `Result` | Prompt input, sample image preview, loading indicator, and download controls |
+| `/buy` | `BuyCredit` | Pricing plans page displaying Basic, Advanced, and Business tiers |
+| `*` | `Navigate` | Redirects unknown paths back to `/` |
+
 ## Scripts
 
 - `npm run dev` — Start Vite development server
