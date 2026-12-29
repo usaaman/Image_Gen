@@ -24,7 +24,7 @@ const Testimonials = () => {
                             <p className='text-gray-500 mb-4'>{testimonial.role}</p>
                             <div className='flex mb-4' role='img' aria-label={`${testimonial.stars} out of 5 stars`}>
                                 {Array(testimonial.stars).fill().map((item, starIdx) => (
-                                    <img key={starIdx} src={assets.rating_star} alt="" />
+                                    <img key={starIdx} src={assets.rating_star} alt="" aria-hidden="true" />
                                 ))}
                             </div>
                             <blockquote className='text-center text-sm text-gray-600 m-0'>{testimonial.text}</blockquote>
