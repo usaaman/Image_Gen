@@ -14,18 +14,18 @@ const Steps = () => {
 
             <p className='text-lg text-gray-600 mb-8'>Transform Words Into Stunning Images</p>
 
-            <div className='space-y-4 w-full max-w-3xl text-sm'>
+            <ol className='space-y-4 w-full max-w-3xl text-sm list-none p-0 m-0'>
                 {stepsData.map((item, index) => (
-                    <div key={index}
+                    <li key={index}
                         className='flex items-start sm:items-center gap-4 p-4 sm:p-5 px-5 sm:px-8 bg-white/20 shadow-md border cursor-pointer hover:scale-[1.02] transition-all duration-300 rounded-lg'>
                         <img width={40} src={item.icon} alt={`${item.title} icon`} />
                         <div>
-                            <h2 className='text-xl font-medium'>{item.title}</h2>
+                            <h3 className='text-xl font-medium'>{item.title}</h3>
                             <p className='text-gray-500'>{item.description}</p>
                         </div>
-                    </div>
+                    </li>
                 ))}
-            </div>
+            </ol>
         </motion.section>
     )
 }
