@@ -31,3 +31,11 @@ npm run dev
 - `npm run build` — Create production build
 - `npm run lint` — Run Oxlint checks
 - `npm run preview` — Preview production build locally
+
+## Commit Convention
+
+All commits in this repository follow the format:
+
+```text
+Muhammad Usman BSE241014: <meaningful message>
+```
