@@ -31,7 +31,7 @@ const Result = () => {
                     <img src={image} alt="Generated image preview" className='max-w-sm w-full rounded' />
                     <span className={`absolute bottom-0 left-0 h-1 bg-blue-500 ${loading ? 'w-full transition-all duration-[10s]' : 'w-0'}`} />
                 </div>
-                <p className={!loading ? 'hidden' : ''}>Loading.....</p>
+                <p role='status' aria-live='polite' className={!loading ? 'hidden' : 'mt-2 text-sm text-gray-600'}>Loading.....</p>
             </div>
 
             {!isImageLoaded &&
